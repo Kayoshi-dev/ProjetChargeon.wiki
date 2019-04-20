@@ -9,6 +9,6 @@ This software is coded in C#, it may contains some error or unoptimised process,
 
 Here is a picture of the current design :
 
-![Current Design](https://imgur.com/oTMDvta)
+![Current Design](https://user-images.githubusercontent.com/28494879/56449529-c6f8bb80-631a-11e9-87ad-7630f9c6e68f.png)
 
 This Wiki will allow us to put some good practice and some advice.
